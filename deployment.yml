@@ -17,10 +17,6 @@ spec:
       spec:
         containers:
           - name: my-app-container
-            image: swasinkatreddi/my-app:12345
+            image: badulla00/my-app:12345
             ports:
               - containerPort: 8080
-  template:
-    spec:
-      containers:
-        - image: badulla00/my-app:20778cf
