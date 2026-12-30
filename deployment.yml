@@ -23,4 +23,4 @@ spec:
   template:
     spec:
       containers:
-        - image: badulla00/my-app:20778cf
+        - image: badulla00/my-app:e2d034f
