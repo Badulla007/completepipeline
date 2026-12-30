@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -9,14 +10,14 @@ spec:
   selector:
     matchLabels:
       app: my-app
-    template:
-      metadata:
-        name: my-pod
-        labels:
-          app: my-app
-      spec:
-        containers:
-          - name: my-app-container
-            image: badulla00/my-app:12345
-            ports:
-              - containerPort: 8080
+  template:
+    metadata:
+      name: my-pod
+      labels:
+        app: my-app
+    spec:
+      containers:
+        - name: my-app-container
+          image: badulla00/my-app:12345
+          ports:
+            - containerPort: 8080
